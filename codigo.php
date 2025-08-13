@@ -1,8 +1,8 @@
 <?php
 
 
-class t                                                           
-{ 
+class t
+{
     private $ts;
     private $us;
     private $c;
